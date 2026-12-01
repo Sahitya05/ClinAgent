@@ -91,3 +91,4 @@ npm run test:e2e
 The test runner uses Microsoft Edge on Windows. On other systems install the Playwright Chromium browser using `npx playwright install chromium`. Tests exercise the real application and live registry, so an internet connection is required. They write screenshots, sample CSV exports and a PDF report under `submission/` using fictional demo data.
 
 Read [SUBMISSION_GUIDE.md](SUBMISSION_GUIDE.md) for a presentation script and project explanation.
+"# ClinAgent" 
