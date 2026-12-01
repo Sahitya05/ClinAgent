@@ -514,9 +514,8 @@ nav { display: grid; gap: 5px; }
   font-size: 12px;
 }
 
-/* ============================================================
-   PANELS / CARDS
-   ============================================================ */
+
+/*    PANELS / CARDS    */
 .panel {
   padding: 24px;
   background: var(--card);
@@ -549,9 +548,7 @@ nav { display: grid; gap: 5px; }
   vertical-align: middle;
 }
 
-/* ============================================================
-   DASHBOARD GRID
-   ============================================================ */
+/*    DASHBOARD GRID    */
 .dashboard-grid {
   display: grid;
   grid-template-columns: 1.25fr .75fr;
@@ -559,9 +556,7 @@ nav { display: grid; gap: 5px; }
   margin-bottom: 18px;
 }
 
-/* ============================================================
-   FOCUS PERSON / PATIENT HERO
-   ============================================================ */
+/*    FOCUS PERSON / PATIENT HERO    */
 .focus-person {
   display: flex;
   align-items: center;
@@ -597,9 +592,7 @@ nav { display: grid; gap: 5px; }
   background: rgba(133,138,114,.1);
 }
 
-/* ============================================================
-   MATCH HIGHLIGHT
-   ============================================================ */
+/*    MATCH HIGHLIGHT    */
 .match-highlight {
   display: flex;
   align-items: center;
@@ -617,9 +610,7 @@ nav { display: grid; gap: 5px; }
 .match-score { color: var(--terracotta); font-size: 25px; font-weight: 700; }
 .match-score small { color: var(--muted); font-size: 11px; font-weight: 400; }
 
-/* ============================================================
-   ALERTS
-   ============================================================ */
+/*    ALERTS    */
 .alert-list { display: grid; gap: 2px; }
 
 .alert-item {
@@ -647,9 +638,7 @@ nav { display: grid; gap: 5px; }
 .alert-item p, .alert-item span { display: block; margin: 4px 0 0; color: var(--muted); font-size: 11px; }
 .alert-item span { font-size: 10px; }
 
-/* ============================================================
-   TABLE
-   ============================================================ */
+/*    TABLE     */
 .table-panel { overflow: hidden; }
 .table-wrap  { overflow-x: auto; }
 
@@ -712,9 +701,8 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 }
 .row-arrow:hover { background: rgba(133,138,114,.15); color: var(--foreground); }
 
-/* ============================================================
-   TOOLBAR / SEARCH
-   ============================================================ */
+
+/*    TOOLBAR / SEARCH    */
 .toolbar {
   display: flex;
   align-items: center;
@@ -752,9 +740,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 
 .toolbar-count { margin-left: auto; color: var(--muted); font-size: 11px; }
 
-/* ============================================================
-   TRIAL CARDS
-   ============================================================ */
+/*    TRIAL CARDS    */
 .trial-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -806,9 +792,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 
 .trial-bottom b { color: var(--olive); font-size: 17px; }
 
-/* ============================================================
-   MONITOR GRID
-   ============================================================ */
+/*    MONITOR GRID    */
 .monitor-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 18px; }
 
 .signal-row {
@@ -834,9 +818,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 .signal-value { margin-left: auto; color: var(--terracotta); font-size: 15px; font-weight: 700; }
 .signal-value small { font-size: 10px; font-weight: 400; }
 
-/* ============================================================
-   CHART AREA
-   ============================================================ */
+/*    CHART AREA    */
 .chart-area { display: flex; margin-top: 16px; color: var(--olive); }
 .chart-labels { display: flex; flex-direction: column; justify-content: space-between; color: var(--muted); font-size: 9px; padding: 0 8px 15px 0; }
 .chart-area svg { width: 100%; height: 160px; overflow: visible; }
@@ -865,9 +847,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 .violet-dot { background: var(--sage); }
 .amber-dot  { background: var(--gold); }
 
-/* ============================================================
-   LIVE LABEL / COMPLETE
-   ============================================================ */
+/*    LIVE LABEL / COMPLETE    */
 .live-label, .profile-complete {
   color: var(--olive);
   font-size: 11px;
@@ -876,9 +856,8 @@ td { padding: 14px; border-top: 1px solid var(--line); }
   gap: 7px;
 }
 
-/* ============================================================
-   APPOINTMENTS
-   ============================================================ */
+
+/*    APPOINTMENTS    */
 .appointment-list { display: grid; gap: 12px; }
 
 .appointment, .patient-appointment {
@@ -916,9 +895,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 .appointment .muted, .patient-appointment .muted { display: flex; align-items: center; gap: 5px; margin: 0; }
 .appointment .small-avatar { margin-left: auto; }
 
-/* ============================================================
-   PATIENT HERO
-   ============================================================ */
+/*    PATIENT HERO    */
 .patient-hero {
   display: flex;
   align-items: center;
@@ -937,9 +914,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 .patient-hero p { margin: 5px 0; color: var(--muted); font-size: 12px; }
 .patient-hero .outline-button { margin-left: auto; }
 
-/* ============================================================
-   SECTION TITLE
-   ============================================================ */
+/*    SECTION TITLE    */
 .section-title {
   display: flex;
   justify-content: space-between;
@@ -949,9 +924,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 
 .section-title h2 { margin-top: 7px; }
 
-/* ============================================================
-   PATIENT TRIALS
-   ============================================================ */
+/*    PATIENT TRIALS    */
 .patient-trials {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -966,8 +939,6 @@ td { padding: 14px; border-top: 1px solid var(--line); }
   box-shadow: 0 6px 20px rgba(133,138,114,.1);
   transition: transform .25s cubic-bezier(.22,.68,0,1.2), box-shadow .25s ease;
 }
-
-
 
 .patient-trial.unavailable { opacity: .62; }
 .patient-trial h3 { margin: 14px 0 5px; font-size: 17px; }
@@ -996,9 +967,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
   margin-top: 20px;
 }
 
-/* ============================================================
-   MODAL
-   ============================================================ */
+/*    MODAL    */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1065,9 +1034,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
 .success-state h3 { font-size: 19px; }
 .success-state p  { color: var(--muted); font-size: 12px; margin-bottom: 22px; }
 
-/* ============================================================
-   LOGIN SHELL
-   ============================================================ */
+/*    LOGIN SHELL    */
 .login-shell {
   min-height: 100vh;
   position: relative;
@@ -1121,9 +1088,7 @@ td { padding: 14px; border-top: 1px solid var(--line); }
   line-height: 1.7;
 }
 
-/* ============================================================
-   ACCESS CARDS (LOGIN ROLE PICKER)
-   ============================================================ */
+/*    ACCESS CARDS (LOGIN ROLE PICKER)     */
 .access-cards { display: grid; gap: 10px; margin: 24px 0 18px; text-align: left; }
 
 .access-card {
