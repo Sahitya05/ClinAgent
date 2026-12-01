@@ -1,0 +1,55 @@
+.filter-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.filter-bar label { display: grid; gap: 8px; color: var(--muted); font-size: 12px; }
+.filter-bar input, .filter-bar select {
+  width: 100%; min-width: 0; height: 42px; padding: 0 12px; color: var(--foreground);
+  border: 1px solid var(--line); border-radius: 9px; background: var(--card); font-size: 13px;
+}
+.clinical-banner {
+  display: flex; align-items: flex-start; gap: 12px; margin: 20px 0; padding: 16px 18px;
+  border: 1px solid var(--line); border-radius: 12px; background: #fbf3dc88;
+  color: var(--foreground); font-size: 12px; line-height: 1.7;
+}
+.clinical-banner svg { flex-shrink: 0; margin-top: 2px; color: var(--olive); }
+.detail-shell { width: min(1120px, 100%); margin: 0 auto; padding: 32px 24px 64px; }
+.detail-shell .detail-actions { margin-bottom: 24px; }
+.detail-shell h1 { font-size: clamp(24px, 3vw, 34px); line-height: 1.25; margin: 12px 0; }
+.detail-shell .patient-hero { gap: 24px; }
+.detail-shell .patient-hero > div:first-child { flex: 1; min-width: 0; }
+.detail-shell .big-score { flex-shrink: 0; font-size: 42px; }
+.detail-shell .big-score small { font-size: 12px; }
+.detail-shell .reason { display: block; margin-top: 16px; font-size: 13px; line-height: 1.8; }
+.detail-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.criteria-block { white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.8 ui-sans-serif, system-ui, sans-serif; margin: 18px 0 0; }
+.study-summary { overflow-wrap: anywhere; }
+.directory-label { margin: 16px 0; }
+.appointment > div { min-width: 0; overflow-wrap: anywhere; }
+.auth-form input[type='checkbox'] { width: 18px; min-height: 18px; height: 18px; padding: 0; flex-shrink: 0; accent-color: var(--olive); }
+.reviewer-code { text-align: left; color: var(--muted); }
+
+@media (max-width: 680px) {
+  .filter-bar, .detail-split { grid-template-columns: 1fr; }
+  .filter-bar { padding: 14px; gap: 12px; }
+  .detail-shell { padding: 20px 16px 40px; }
+  .panel-heading { gap: 12px; flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+@media print {
+  .detail-shell { width: 100%; max-width: none; padding: 0; margin: 0; }
+  .detail-split { display: block; }
+  .mobile-nav { display: none !important; }
+  .patient-hero { break-inside: avoid; }
+  h1, h2, .eyebrow { break-after: avoid; }
+}
