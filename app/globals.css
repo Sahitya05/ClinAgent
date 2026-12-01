@@ -34,16 +34,15 @@
   * { animation: none !important; transition: none !important; }
 }
 
-/* ============================================================
+/* 
    WARM EARTHY DESIGN SYSTEM — Single authoritative token set
-   ============================================================
    #F2E4B5 — warm cream       (35% backgrounds)
    #858A72 — muted olive      (20% main sections)
    #A7A88D — soft sage/khaki  (15% cards / secondary)
    #A88E79 — warm taupe       (12% text / supporting UI)
    #C9895F — warm terracotta  (10% accent)
    #F7C95E — golden yellow    (8%  highlights / CTA)
-   ============================================================ */
+ */
 
 :root {
   /* Core palette */
@@ -74,9 +73,7 @@
   color-scheme: light;
 }
 
-/* ============================================================
-   BASE RESET
-   ============================================================ */
+/*    BASE RESET    */
 *, *::before, *::after { box-sizing: border-box; border-color: var(--line); }
 
 body {
@@ -97,9 +94,7 @@ button, input, select, textarea { font: inherit; }
 button { cursor: pointer; color: inherit; }
 button:disabled { cursor: not-allowed; opacity: .55; }
 
-/* ============================================================
-   KEYFRAME ANIMATIONS
-   ============================================================ */
+/*    KEYFRAME ANIMATIONS    */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }
@@ -139,9 +134,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
   to   { opacity: 1; transform: scale(1); }
 }
 
-/* ============================================================
-   ANIMATION UTILITY CLASSES
-   ============================================================ */
+/*    ANIMATION UTILITY CLASSES    */
 .anim-fade-in-up  { animation: fadeInUp .5s cubic-bezier(.22,.68,0,1.2) both; }
 .anim-fade-in     { animation: fadeIn .4s ease both; }
 .anim-slide-left  { animation: slideInLeft .45s cubic-bezier(.22,.68,0,1.2) both; }
@@ -154,9 +147,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
 .anim-delay-5 { animation-delay: .40s; }
 .anim-delay-6 { animation-delay: .48s; }
 
-/* ============================================================
-   APP SHELL
-   ============================================================ */
+/*    APP SHELL    */
 .app-shell {
   min-height: 100vh;
   display: flex;
@@ -165,9 +156,7 @@ button:disabled { cursor: not-allowed; opacity: .55; }
   animation: fadeIn .4s ease both;
 }
 
-/* ============================================================
-   SIDEBAR
-   ============================================================ */
+/*    SIDEBAR    */
 .sidebar-wrap { width: 250px; flex: none; }
 
 .sidebar {
@@ -297,9 +286,7 @@ nav { display: grid; gap: 5px; }
 
 .profile-mini div:last-child { display: grid; gap: 4px; }
 
-/* ============================================================
-   AVATARS
-   ============================================================ */
+/*    AVATARS    */
 .avatar, .top-avatar, .small-avatar, .large-avatar, .patient-hero-avatar {
   display: grid;
   place-items: center;
@@ -314,9 +301,7 @@ nav { display: grid; gap: 5px; }
   font-size: 10px;
 }
 
-/* ============================================================
-   MAIN AREA & TOPBAR
-   ============================================================ */
+/*    MAIN AREA & TOPBAR    */
 .main-area { min-width: 0; flex: 1; }
 
 .topbar {
@@ -387,9 +372,7 @@ nav { display: grid; gap: 5px; }
 
 .mobile-menu { display: none; }
 
-/* ============================================================
-   CONTENT AREA
-   ============================================================ */
+/*    CONTENT AREA    */
 .content {
   max-width: 1240px;
   padding: 42px clamp(24px, 4vw, 58px) 72px;
@@ -427,9 +410,7 @@ nav { display: grid; gap: 5px; }
   line-height: 1.6;
 }
 
-/* ============================================================
-   BUTTONS
-   ============================================================ */
+/*    BUTTONS    */
 .primary-button, .outline-button, .filter-button, .text-button {
   display: inline-flex;
   align-items: center;
@@ -476,9 +457,7 @@ nav { display: grid; gap: 5px; }
 
 .text-button:hover { color: var(--olive); }
 
-/* ============================================================
-   STAT CARDS
-   ============================================================ */
+/*    STAT CARDS    */
 .stat-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
